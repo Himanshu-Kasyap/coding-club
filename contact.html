@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Coding Club Contact - Leadership Team and Contact Information">
+    <meta name="keywords" content="coding, club, contact, leadership, team">
+    <meta name="author" content="Coding Club">
+    <title>Contact - Coding Club</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="sidebar-fix.css">
+    <link rel="stylesheet" href="dark-mode.css">
+    <link rel="stylesheet" href="page-structure-fix.css">
+    <link rel="stylesheet" href="enhanced-modern-styles.css">
+    <link rel="stylesheet" href="enhanced-page-styles.css">
+</head>
+<body class="sidebar-layout">
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1 class="sidebar-logo">Coding Club</h1>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <ul class="sidebar-menu">
+                <li class="sidebar-item">
+                    <a href="dashboard.html" class="sidebar-link">
+                        <span class="sidebar-icon">📊</span>
+                        <span class="sidebar-text">Dashboard</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="events.html" class="sidebar-link">
+                        <span class="sidebar-icon">📅</span>
+                        <span class="sidebar-text">Events</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="leaderboard.html" class="sidebar-link">
+                        <span class="sidebar-icon">🏆</span>
+                        <span class="sidebar-text">Leaderboard</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="projects.html" class="sidebar-link">
+                        <span class="sidebar-icon">💻</span>
+                        <span class="sidebar-text">Projects</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="contact.html" class="sidebar-link active">
+                        <span class="sidebar-icon">📧</span>
+                        <span class="sidebar-text">Contact</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <!-- Dark Mode Toggle -->
+        <div class="sidebar-footer">
+            <div class="dark-mode-toggle">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon sun">☀️</span>
+                    <span class="theme-icon moon">🌙</span>
+                    <span class="toggle-slider"></span>
+                </button>
+                <span class="theme-label">Dark Mode</span>
+            </div>
+        </div>
+        
+        <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+            <span class="toggle-icon">‹</span>
+        </button>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <div class="content-wrapper">
+            <div class="dashboard-container">
+                <!-- Contact Header -->
+                <div class="dashboard-header animate-fade-in">
+                    <h1 class="dashboard-title">Meet Our Team</h1>
+                    <p class="dashboard-subtitle">Get in touch with our club leadership team. Whether you have questions about events, need technical help, or want to get more involved, our team is here to help!</p>
+                </div>
+            
+                <div class="page-content">
+                <!-- Welcome Section -->
+                <div class="welcome-section">
+                    <div class="welcome-content">
+                        <h2 class="welcome-title">Need Help? 💬</h2>
+                        <p class="welcome-subtitle">Our dedicated team is here to support your coding journey and answer any questions</p>
+                    </div>
+                    <div class="welcome-actions">
+                        <a href="mailto:codingclub@university.edu" class="btn btn-primary">
+                            <span>📧</span>
+                            Email Us
+                        </a>
+                        <a href="#team" class="btn btn-secondary">Meet the Team</a>
+                    </div>
+                </div>
+                
+                <!-- Club Leadership Section -->
+                <div class="achievements-section" id="team">
+                    <div class="achievements-header">
+                        <h3 class="achievements-title">Club Leadership</h3>
+                        <span class="achievements-count">4 members</span>
+                    </div>
+                    
+                    <div class="achievements-content" id="leader-grid">
+                        <!-- Club Leader -->
+                        <div class="achievement-item">
+                            <div class="achievement-icon">👑</div>
+                            <div class="achievement-info">
+                                <div class="achievement-title">Alice Johnson</div>
+                                <div class="achievement-description">Club President • Full-Stack Development • Alice is a senior computer science student with 4+ years of web development experience. She founded the coding club to create a collaborative learning environment for students of all skill levels.</div>
+                                <div class="achievement-date">alice.johnson@university.edu</div>
+                            </div>
+                            <div class="achievement-points">Contact</div>
+                        </div>
+                                    <span class="method-icon">💬</span>
+                                    <span class="method-text">AliceJ#1234</span>
+                                </a>
+                                <a href="https://linkedin.com/in/alice-johnson-dev" class="contact-method linkedin" target="_blank">
+                                    <span class="method-icon">💼</span>
+                                    <span class="method-text">LinkedIn Profile</span>
+                                </a>
+                                <div class="contact-method phone">
+                                    <span class="method-icon">📱</span>
+                                    <span class="method-text">+1 (555) 123-4567</span>
+                                </div>
+                                <div class="contact-method office-hours">
+                                    <span class="method-icon">🕐</span>
+                                    <span class="method-text">Office Hours: Mon/Wed 2-4 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Co-Leaders Section -->
+                <div class="leadership-section">
+                    <div class="leadership-header">
+                        <h3 class="leadership-title">Co-Leaders</h3>
+                        <div class="leadership-divider"></div>
+                    </div>
+                    
+                    <div class="contacts-grid" id="co-leaders-grid">
+                        <!-- Co-Leader 1 -->
+                        <div class="contact-card co-leader">
+                            <div class="contact-header">
+                                <div class="contact-avatar">BS</div>
+                                <div class="contact-info">
+                                    <h4 class="contact-name">Bob Smith</h4>
+                                    <div class="contact-title">Vice President - Events</div>
+                                    <div class="contact-specialties">
+                                        <span class="specialty-tag">Frontend Development</span>
+                                        <span class="specialty-tag">Vue.js</span>
+                                        <span class="specialty-tag">CSS/SASS</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contact-bio">
+                                <p>Bob specializes in frontend technologies and leads our workshop planning. He's passionate about creating engaging learning experiences and organizing coding competitions.</p>
+                            </div>
+                            <div class="contact-methods">
+                                <a href="mailto:bob.smith@university.edu" class="contact-method email">
+                                    <span class="method-icon">📧</span>
+                                    <span class="method-text">bob.smith@university.edu</span>
+                                </a>
+                                <a href="#" class="contact-method discord" onclick="alert('Discord: BobS#5678')">
+                                    <span class="method-icon">💬</span>
+                                    <span class="method-text">BobS#5678</span>
+                                </a>
+                                <a href="https://linkedin.com/in/bob-smith-frontend" class="contact-method linkedin" target="_blank">
+                                    <span class="method-icon">💼</span>
+                                    <span class="method-text">LinkedIn Profile</span>
+                                </a>
+                                <div class="contact-method phone">
+                                    <span class="method-icon">📱</span>
+                                    <span class="method-text">+1 (555) 234-5678</span>
+                                </div>
+                                <div class="contact-method office-hours">
+                                    <span class="method-icon">🕐</span>
+                                    <span class="method-text">Office Hours: Tue/Thu 1-3 PM</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Co-Leader 2 -->
+                        <div class="contact-card co-leader">
+                            <div class="contact-header">
+                                <div class="contact-avatar">CD</div>
+                                <div class="contact-info">
+                                    <h4 class="contact-name">Charlie Davis</h4>
+                                    <div class="contact-title">Vice President - Projects</div>
+                                    <div class="contact-specialties">
+                                        <span class="specialty-tag">Machine Learning</span>
+                                        <span class="specialty-tag">Python</span>
+                                        <span class="specialty-tag">Data Science</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contact-bio">
+                                <p>Charlie oversees collaborative projects and mentors members interested in AI/ML. He has experience with several successful open-source projects and internships at tech companies.</p>
+                            </div>
+                            <div class="contact-methods">
+                                <a href="mailto:charlie.davis@university.edu" class="contact-method email">
+                                    <span class="method-icon">📧</span>
+                                    <span class="method-text">charlie.davis@university.edu</span>
+                                </a>
+                                <a href="#" class="contact-method discord" onclick="alert('Discord: CharlieD#9012')">
+                                    <span class="method-icon">💬</span>
+                                    <span class="method-text">CharlieD#9012</span>
+                                </a>
+                                <a href="https://linkedin.com/in/charlie-davis-ml" class="contact-method linkedin" target="_blank">
+                                    <span class="method-icon">💼</span>
+                                    <span class="method-text">LinkedIn Profile</span>
+                                </a>
+                                <div class="contact-method phone">
+                                    <span class="method-icon">📱</span>
+                                    <span class="method-text">+1 (555) 345-6789</span>
+                                </div>
+                                <div class="contact-method office-hours">
+                                    <span class="method-icon">🕐</span>
+                                    <span class="method-text">Office Hours: Wed/Fri 3-5 PM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Coordinators Section -->
+                <div class="leadership-section">
+                    <div class="leadership-header">
+                        <h3 class="leadership-title">Coordinators</h3>
+                        <div class="leadership-divider"></div>
+                    </div>
+                    
+                    <div class="contacts-grid" id="coordinators-grid">
+                        <!-- Coordinator 1 -->
+                        <div class="contact-card coordinator">
+                            <div class="contact-header">
+                                <div class="contact-avatar">DW</div>
+                                <div class="contact-info">
+                                    <h4 class="contact-name">Diana Wilson</h4>
+                                    <div class="contact-title">Technical Coordinator</div>
+                                    <div class="contact-specialties">
+                                        <span class="specialty-tag">Blockchain</span>
+                                        <span class="specialty-tag">Solidity</span>
+                                        <span class="specialty-tag">Web3</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contact-bio">
+                                <p>Diana manages our technical infrastructure and helps with advanced programming challenges. She's our go-to person for blockchain and cryptocurrency-related projects.</p>
+                            </div>
+                            <div class="contact-methods">
+                                <a href="mailto:diana.wilson@university.edu" class="contact-method email">
+                                    <span class="method-icon">📧</span>
+                                    <span class="method-text">diana.wilson@university.edu</span>
+                                </a>
+                                <a href="#" class="contact-method discord" onclick="alert('Discord: DianaW#3456')">
+                                    <span class="method-icon">💬</span>
+                                    <span class="method-text">DianaW#3456</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Coordinator 2 -->
+                        <div class="contact-card coordinator">
+                            <div class="contact-header">
+                                <div class="contact-avatar">EM</div>
+                                <div class="contact-info">
+                                    <h4 class="contact-name">Eva Martinez</h4>
+                                    <div class="contact-title">Community Coordinator</div>
+                                    <div class="contact-specialties">
+                                        <span class="specialty-tag">Community Building</span>
+                                        <span class="specialty-tag">Event Planning</span>
+                                        <span class="specialty-tag">Social Media</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contact-bio">
+                                <p>Eva handles community outreach, social media, and helps new members get integrated into the club. She's also our liaison with other student organizations.</p>
+                            </div>
+                            <div class="contact-methods">
+                                <a href="mailto:eva.martinez@university.edu" class="contact-method email">
+                                    <span class="method-icon">📧</span>
+                                    <span class="method-text">eva.martinez@university.edu</span>
+                                </a>
+                                <a href="#" class="contact-method discord" onclick="alert('Discord: EvaM#7890')">
+                                    <span class="method-icon">💬</span>
+                                    <span class="method-text">EvaM#7890</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Coordinator 3 -->
+                        <div class="contact-card coordinator">
+                            <div class="contact-header">
+                                <div class="contact-avatar">FG</div>
+                                <div class="contact-info">
+                                    <h4 class="contact-name">Frank Garcia</h4>
+                                    <div class="contact-title">Workshop Coordinator</div>
+                                    <div class="contact-specialties">
+                                        <span class="specialty-tag">Mobile Development</span>
+                                        <span class="specialty-tag">React Native</span>
+                                        <span class="specialty-tag">Flutter</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contact-bio">
+                                <p>Frank coordinates our technical workshops and beginner-friendly sessions. He specializes in mobile app development and loves helping newcomers learn their first programming language.</p>
+                            </div>
+                            <div class="contact-methods">
+                                <a href="mailto:frank.garcia@university.edu" class="contact-method email">
+                                    <span class="method-icon">📧</span>
+                                    <span class="method-text">frank.garcia@university.edu</span>
+                                </a>
+                                <a href="#" class="contact-method discord" onclick="alert('Discord: FrankG#2468')">
+                                    <span class="method-icon">💬</span>
+                                    <span class="method-text">FrankG#2468</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- General Contact Info -->
+                <div class="general-contact">
+                    <div class="general-contact-card">
+                        <div class="general-contact-header">
+                            <div class="general-contact-icon">📧</div>
+                            <h4 class="general-contact-title">General Inquiries</h4>
+                        </div>
+                        <p class="general-contact-text">
+                            For general questions or if you're not sure who to contact, 
+                            reach out to us at <a href="mailto:info@codingclub.org">info@codingclub.org</a>
+                        </p>
+                    </div>
+                    
+                    <div class="general-contact-card">
+                        <div class="general-contact-header">
+                            <div class="general-contact-icon">💬</div>
+                            <h4 class="general-contact-title">Join Our Discord</h4>
+                        </div>
+                        <p class="general-contact-text">
+                            Connect with fellow members and get real-time updates on our 
+                            <a href="#" onclick="alert('Discord invite link would go here')">Discord server</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Coding Club. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize contact when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof contactManager !== 'undefined') {
+                contactManager.init();
+            }
+        });
+    </script>
+</body>
+</html>

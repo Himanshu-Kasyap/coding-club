@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Coding Club Dashboard - User Profile and Achievements">
+    <meta name="keywords" content="coding, club, dashboard, profile, achievements">
+    <meta name="author" content="Coding Club">
+    <title>Dashboard - Coding Club</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="sidebar-fix.css">
+    <link rel="stylesheet" href="dashboard-enhanced.css">
+    <link rel="stylesheet" href="dark-mode.css">
+    <link rel="stylesheet" href="page-structure-fix.css">
+    <link rel="stylesheet" href="enhanced-modern-styles.css">
+    <link rel="stylesheet" href="enhanced-page-styles.css">
+    <link rel="stylesheet" href="enhanced-global-styles.css">
+    <link rel="stylesheet" href="enhanced-pages.css">
+</head>
+<body class="sidebar-layout">
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1 class="sidebar-logo">Coding Club</h1>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <ul class="sidebar-menu">
+                <li class="sidebar-item">
+                    <a href="dashboard.html" class="sidebar-link active">
+                        <span class="sidebar-icon">📊</span>
+                        <span class="sidebar-text">Dashboard</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="events.html" class="sidebar-link">
+                        <span class="sidebar-icon">📅</span>
+                        <span class="sidebar-text">Events</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="leaderboard.html" class="sidebar-link">
+                        <span class="sidebar-icon">🏆</span>
+                        <span class="sidebar-text">Leaderboard</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="projects.html" class="sidebar-link">
+                        <span class="sidebar-icon">💻</span>
+                        <span class="sidebar-text">Projects</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="contact.html" class="sidebar-link">
+                        <span class="sidebar-icon">📧</span>
+                        <span class="sidebar-text">Contact</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <!-- Dark Mode Toggle -->
+        <div class="sidebar-footer">
+            <div class="dark-mode-toggle">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon sun">☀️</span>
+                    <span class="theme-icon moon">🌙</span>
+                    <span class="toggle-slider"></span>
+                </button>
+                <span class="theme-label">Dark Mode</span>
+            </div>
+        </div>
+        
+        <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+            <span class="toggle-icon">‹</span>
+        </button>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <div class="content-wrapper">
+            <div class="dashboard-container">
+                <!-- Dashboard Header -->
+                <div class="dashboard-header animate-fade-in">
+                    <h1 class="dashboard-title">Welcome to Your Dashboard</h1>
+                    <p class="dashboard-subtitle">Track your progress and achievements in the coding community</p>
+                </div>
+            
+                <div class="page-content">
+                <!-- Welcome Section -->
+                <div class="welcome-section">
+                    <div class="welcome-content">
+                        <h2 class="welcome-title">Welcome back! 👋</h2>
+                        <p class="welcome-subtitle">Here's what's happening in your coding journey</p>
+                    </div>
+                    <div class="welcome-actions">
+                        <a href="events.html" class="welcome-btn primary">
+                            <span class="btn-icon">📅</span>
+                            View Events
+                        </a>
+                        <a href="projects.html" class="welcome-btn secondary">
+                            <span class="btn-icon">💻</span>
+                            Browse Projects
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Profile Section -->
+                <div class="profile-section">
+                    <div class="profile-card">
+                        <div class="profile-header">
+                            <div class="profile-avatar">
+                                <span class="avatar-initials" id="user-initials">AJ</span>
+                            </div>
+                            <div class="profile-info">
+                                <h3 class="profile-name" id="user-name">Alice Johnson</h3>
+                                <p class="profile-email" id="user-email">alice.johnson@university.edu</p>
+                                <div class="profile-meta">
+                                    <span class="member-since">Member since: <span id="member-since">September 2023</span></span>
+                                </div>
+                                <!-- Domain Skills -->
+                                <div class="domain-skills">
+                                    <h4 class="skills-title">Domain Skills</h4>
+                                    <div class="skills-list">
+                                        <span class="skill-badge expert">Full-Stack Development</span>
+                                        <span class="skill-badge advanced">React/Node.js</span>
+                                        <span class="skill-badge intermediate">Machine Learning</span>
+                                        <span class="skill-badge beginner">Blockchain</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="profile-stats">
+                            <div class="stat-item">
+                                <div class="stat-value" id="user-points">2,450</div>
+                                <div class="stat-label">Points</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value" id="user-level">Expert</div>
+                                <div class="stat-label">Level</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value" id="user-achievements-count">12</div>
+                                <div class="stat-label">Achievements</div>
+                            </div>
+                        </div>
+                        
+                        <div class="level-progress">
+                            <div class="progress-label">
+                                <span>Progress to next level</span>
+                                <span id="progress-text">150/300</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progress-fill" style="width: 50%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Stats Overview -->
+                <div class="stats-overview">
+                    <div class="stat-card">
+                        <div class="stat-icon">🎯</div>
+                        <div class="stat-info">
+                            <div class="stat-number" id="total-points">2,450</div>
+                            <div class="stat-label">Total Points</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-info">
+                            <div class="stat-number" id="total-achievements">12</div>
+                            <div class="stat-label">Achievements</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📈</div>
+                        <div class="stat-info">
+                            <div class="stat-number" id="current-level">Expert</div>
+                            <div class="stat-label">Current Level</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🎪</div>
+                        <div class="stat-info">
+                            <div class="stat-number" id="events-attended">18</div>
+                            <div class="stat-label">Events Attended</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements Section -->
+                <div class="achievements-section">
+                    <div class="achievements-card">
+                        <div class="achievements-header">
+                            <h3 class="achievements-title">Recent Achievements</h3>
+                            <span class="achievements-count" id="achievements-total">12 achievements</span>
+                        </div>
+                        
+                        <div class="achievements-content" id="achievements-content">
+                            <!-- Example Achievements -->
+                            <div class="achievement-item">
+                                <div class="achievement-icon">🏆</div>
+                                <div class="achievement-info">
+                                    <div class="achievement-title">React Hackathon Winner</div>
+                                    <div class="achievement-description">First place in the 24-hour React development challenge</div>
+                                    <div class="achievement-date">2 days ago</div>
+                                </div>
+                                <div class="achievement-points">+200 pts</div>
+                            </div>
+                            
+                            <div class="achievement-item">
+                                <div class="achievement-icon">🎯</div>
+                                <div class="achievement-info">
+                                    <div class="achievement-title">Level Up!</div>
+                                    <div class="achievement-description">Advanced to Expert level</div>
+                                    <div class="achievement-date">1 week ago</div>
+                                </div>
+                                <div class="achievement-points">+100 pts</div>
+                            </div>
+                            
+                            <div class="achievement-item">
+                                <div class="achievement-icon">💻</div>
+                                <div class="achievement-info">
+                                    <div class="achievement-title">Project Collaborator</div>
+                                    <div class="achievement-description">Successfully completed E-Commerce Platform project</div>
+                                    <div class="achievement-date">2 weeks ago</div>
+                                </div>
+                                <div class="achievement-points">+150 pts</div>
+                            </div>
+                            
+                            <div class="achievement-item">
+                                <div class="achievement-icon">📚</div>
+                                <div class="achievement-info">
+                                    <div class="achievement-title">Workshop Attendee</div>
+                                    <div class="achievement-description">Completed Advanced JavaScript workshop</div>
+                                    <div class="achievement-date">3 weeks ago</div>
+                                </div>
+                                <div class="achievement-points">+100 pts</div>
+                            </div>
+                            
+                            <div class="achievement-item">
+                                <div class="achievement-icon">🌟</div>
+                                <div class="achievement-info">
+                                    <div class="achievement-title">First Contribution</div>
+                                    <div class="achievement-description">Made your first open source contribution</div>
+                                    <div class="achievement-date">1 month ago</div>
+                                </div>
+                                <div class="achievement-points">+50 pts</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Empty state -->
+                        <div class="achievements-empty" id="achievements-empty" style="display: none;">
+                            <div class="empty-icon">🏆</div>
+                            <h4 class="empty-title">No Achievements Yet</h4>
+                            <p class="empty-message">
+                                Participate in events and challenges to earn your first achievement!
+                            </p>
+                            <a href="events.html" class="empty-action">
+                                Browse Events
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leaderboard Rank & Current Challenges -->
+                <div class="dashboard-secondary-grid">
+                    <div class="leaderboard-rank-card">
+                        <div class="rank-header">
+                            <h3 class="rank-title">Your Rank</h3>
+                            <div class="rank-badge-large gold">
+                                <span class="rank-number-large">1</span>
+                                <span class="rank-crown-large">👑</span>
+                            </div>
+                        </div>
+                        <div class="rank-details">
+                            <p class="rank-description">You're currently #1 in the club!</p>
+                            <div class="rank-comparison">
+                                <span class="rank-ahead">+270 points ahead of #2</span>
+                            </div>
+                        </div>
+                        <a href="leaderboard.html" class="rank-link">View Full Leaderboard →</a>
+                    </div>
+
+                    <div class="current-challenges-card">
+                        <div class="challenges-header">
+                            <h3 class="challenges-title">Current Running Challenges</h3>
+                            <span class="challenges-count">2 active</span>
+                        </div>
+                        <div class="challenges-list">
+                            <div class="challenge-item">
+                                <div class="challenge-icon">🏃‍♂️</div>
+                                <div class="challenge-info">
+                                    <div class="challenge-name">30-Day Coding Streak</div>
+                                    <div class="challenge-progress">
+                                        <div class="progress-bar-small">
+                                            <div class="progress-fill-small" style="width: 73%"></div>
+                                        </div>
+                                        <span class="progress-text-small">22/30 days</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="challenge-item">
+                                <div class="challenge-icon">🎯</div>
+                                <div class="challenge-info">
+                                    <div class="challenge-name">Event Participation Master</div>
+                                    <div class="challenge-progress">
+                                        <div class="progress-bar-small">
+                                            <div class="progress-fill-small" style="width: 90%"></div>
+                                        </div>
+                                        <span class="progress-text-small">9/10 events</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="events.html" class="challenges-link">View All Challenges →</a>
+                    </div>
+                </div>
+
+                <!-- Recent Activity Section -->
+                <div class="recent-activity">
+                    <div class="section-header">
+                        <h3 class="section-title">Recent Activity</h3>
+                        <a href="events.html" class="section-link">View All Events →</a>
+                    </div>
+                    <div class="activity-timeline" id="activity-timeline">
+                        <!-- Example Activity Items -->
+                        <div class="activity-item">
+                            <div class="activity-icon">🏆</div>
+                            <div class="activity-content">
+                                <div class="activity-title">Won React Hackathon!</div>
+                                <div class="activity-description">Congratulations! You placed 1st in the React Hackathon and earned 200 points.</div>
+                                <div class="activity-time">2 hours ago</div>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">💻</div>
+                            <div class="activity-content">
+                                <div class="activity-title">Joined E-Commerce Platform Project</div>
+                                <div class="activity-description">You've successfully joined the collaborative e-commerce project team.</div>
+                                <div class="activity-time">1 day ago</div>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">📚</div>
+                            <div class="activity-content">
+                                <div class="activity-title">Completed JavaScript Workshop</div>
+                                <div class="activity-description">You attended the Advanced JavaScript workshop and earned 100 points.</div>
+                                <div class="activity-time">3 days ago</div>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">🎯</div>
+                            <div class="activity-content">
+                                <div class="activity-title">Reached Advanced Level!</div>
+                                <div class="activity-description">Your coding skills have improved! You've been promoted to Advanced level.</div>
+                                <div class="activity-time">1 week ago</div>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">🎉</div>
+                            <div class="activity-content">
+                                <div class="activity-title">Welcome to Coding Club!</div>
+                                <div class="activity-description">You've joined the community. Start by exploring events and projects.</div>
+                                <div class="activity-time">2 weeks ago</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Coding Club. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize dashboard when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof dashboardManager !== 'undefined') {
+                dashboardManager.init();
+            }
+        });
+    </script>
+</body>
+</html>

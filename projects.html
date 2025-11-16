@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Coding Club Projects - Collaborative Development Projects">
+    <meta name="keywords" content="coding, club, projects, collaboration, development">
+    <meta name="author" content="Coding Club">
+    <title>Projects - Coding Club</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="sidebar-fix.css">
+    <link rel="stylesheet" href="dark-mode.css">
+    <link rel="stylesheet" href="page-structure-fix.css">
+    <link rel="stylesheet" href="enhanced-modern-styles.css">
+    <link rel="stylesheet" href="enhanced-page-styles.css">
+</head>
+<body class="sidebar-layout">
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1 class="sidebar-logo">Coding Club</h1>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <ul class="sidebar-menu">
+                <li class="sidebar-item">
+                    <a href="dashboard.html" class="sidebar-link">
+                        <span class="sidebar-icon">📊</span>
+                        <span class="sidebar-text">Dashboard</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="events.html" class="sidebar-link">
+                        <span class="sidebar-icon">📅</span>
+                        <span class="sidebar-text">Events</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="leaderboard.html" class="sidebar-link">
+                        <span class="sidebar-icon">🏆</span>
+                        <span class="sidebar-text">Leaderboard</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="projects.html" class="sidebar-link active">
+                        <span class="sidebar-icon">💻</span>
+                        <span class="sidebar-text">Projects</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="contact.html" class="sidebar-link">
+                        <span class="sidebar-icon">📧</span>
+                        <span class="sidebar-text">Contact</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <!-- Dark Mode Toggle -->
+        <div class="sidebar-footer">
+            <div class="dark-mode-toggle">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon sun">☀️</span>
+                    <span class="theme-icon moon">🌙</span>
+                    <span class="toggle-slider"></span>
+                </button>
+                <span class="theme-label">Dark Mode</span>
+            </div>
+        </div>
+        
+        <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+            <span class="toggle-icon">‹</span>
+        </button>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <div class="content-wrapper">
+            <div class="dashboard-container">
+                <!-- Projects Header -->
+                <div class="dashboard-header animate-fade-in">
+                    <h1 class="dashboard-title">Collaborative Projects</h1>
+                    <p class="dashboard-subtitle">Find teammates and build amazing projects together</p>
+                </div>
+            
+                <div class="page-content">
+                <!-- Welcome Section -->
+                <div class="welcome-section">
+                    <div class="welcome-content">
+                        <h2 class="welcome-title">Collaborative Projects 🚀</h2>
+                        <p class="welcome-subtitle">Join existing projects or start your own collaborative coding adventure</p>
+                    </div>
+                    <div class="welcome-actions">
+                        <button class="btn btn-primary" id="create-project-btn">
+                            <span>➕</span>
+                            Create New Project
+                        </button>
+                        <a href="#active-projects" class="btn btn-secondary">Browse Projects</a>
+                    </div>
+                </div>
+                    
+                <!-- Projects Overview -->
+                <div class="dashboard-secondary-grid">
+                    <div class="leaderboard-rank-card">
+                        <div class="rank-header">
+                            <h3 class="rank-title">Active Projects</h3>
+                            <div class="rank-badge-large gold">
+                                <span class="rank-number-large" id="active-projects-count">6</span>
+                                <span class="rank-crown-large">💻</span>
+                            </div>
+                        </div>
+                        <div class="rank-details">
+                            <p class="rank-description">Projects looking for contributors!</p>
+                            <div class="rank-comparison">
+                                <span class="rank-ahead">Join a team and start building</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="current-challenges-card">
+                        <div class="challenges-header">
+                            <h3 class="challenges-title">Project Categories</h3>
+                        </div>
+                        <div class="challenges-list">
+                            <div class="challenge-item">
+                                <div class="challenge-icon">🌐</div>
+                                <div class="challenge-info">
+                                    <div class="challenge-name">Web Development</div>
+                                    <div class="challenge-progress">
+                                        <span class="progress-text-small">3 projects</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="challenge-item">
+                                <div class="challenge-icon">📱</div>
+                                <div class="challenge-info">
+                                    <div class="challenge-name">Mobile Apps</div>
+                                    <div class="challenge-progress">
+                                        <span class="progress-text-small">2 projects</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="challenge-item">
+                                <div class="challenge-icon">🤖</div>
+                                <div class="challenge-info">
+                                    <div class="challenge-name">AI/ML</div>
+                                    <div class="challenge-progress">
+                                        <span class="progress-text-small">1 project</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Active Projects Section -->
+                <div class="achievements-section" id="active-projects">
+                    <div class="achievements-header">
+                        <h3 class="achievements-title">🚀 Active Projects</h3>
+                        <span class="achievements-count" id="projects-count">6 projects</span>
+                    </div>
+                    
+                    <div class="achievements-content" id="projects-grid">
+                        <!-- Example Project Cards -->
+                        <div class="achievement-item">
+                            <div class="achievement-icon">💻</div>
+                            <div class="achievement-info">
+                                <div class="achievement-title">E-Commerce Platform</div>
+                                <div class="achievement-description">Building a full-featured e-commerce platform with user authentication, product catalog, shopping cart, and payment integration. Looking for developers passionate about creating scalable web applications.</div>
+                                <div class="achievement-date">by Alice Johnson • React, Node.js, MongoDB, Express • Looking for 4 members</div>
+                            </div>
+                            <div class="achievement-points">Join</div>
+                        </div>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="project-btn primary">Join Project</a>
+                                <a href="#" class="project-btn secondary">Contact</a>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h4 class="project-title">AI-Powered Study Assistant</h4>
+                                <div class="project-author">by Charlie Davis</div>
+                            </div>
+                            <p class="project-description">
+                                Creating an intelligent study assistant that uses machine learning to personalize learning experiences. The system will analyze study patterns and provide customized recommendations.
+                            </p>
+                            <div class="project-skills">
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">Machine Learning</span>
+                                <span class="skill-tag">TensorFlow</span>
+                                <span class="skill-tag">Flask</span>
+                                <span class="skill-tag">Data Analysis</span>
+                            </div>
+                            <div class="project-meta">
+                                <span class="project-team-size">Looking for 5 members</span>
+                                <span class="project-status open">Open</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="project-btn primary">Join Project</a>
+                                <a href="#" class="project-btn secondary">Contact</a>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h4 class="project-title">Task Management Mobile App</h4>
+                                <div class="project-author">by Bob Smith</div>
+                            </div>
+                            <p class="project-description">
+                                Developing a cross-platform mobile application for task and project management with real-time collaboration features. The app will include task assignment, progress tracking, and team communication.
+                            </p>
+                            <div class="project-skills">
+                                <span class="skill-tag">React Native</span>
+                                <span class="skill-tag">Firebase</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">UI/UX Design</span>
+                            </div>
+                            <div class="project-meta">
+                                <span class="project-team-size">Looking for 3 members</span>
+                                <span class="project-status in-progress">In Progress</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="project-btn secondary">View Progress</a>
+                                <a href="#" class="project-btn secondary">Contact</a>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h4 class="project-title">Blockchain Voting System</h4>
+                                <div class="project-author">by Diana Wilson</div>
+                            </div>
+                            <p class="project-description">
+                                Developing a secure, transparent voting system using blockchain technology. The project aims to create a tamper-proof digital voting platform for organizations and communities.
+                            </p>
+                            <div class="project-skills">
+                                <span class="skill-tag">Solidity</span>
+                                <span class="skill-tag">Web3.js</span>
+                                <span class="skill-tag">Ethereum</span>
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">Cryptography</span>
+                            </div>
+                            <div class="project-meta">
+                                <span class="project-team-size">Looking for 4 members</span>
+                                <span class="project-status open">Open</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="project-btn primary">Join Project</a>
+                                <a href="#" class="project-btn secondary">Contact</a>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h4 class="project-title">Social Media Analytics Dashboard</h4>
+                                <div class="project-author">by Eva Martinez</div>
+                            </div>
+                            <p class="project-description">
+                                Building a comprehensive analytics dashboard for social media management. The platform will aggregate data from multiple social networks and provide insights through interactive visualizations.
+                            </p>
+                            <div class="project-skills">
+                                <span class="skill-tag">Vue.js</span>
+                                <span class="skill-tag">D3.js</span>
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">API Integration</span>
+                                <span class="skill-tag">Data Visualization</span>
+                            </div>
+                            <div class="project-meta">
+                                <span class="project-team-size">Looking for 3 members</span>
+                                <span class="project-status open">Open</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="project-btn primary">Join Project</a>
+                                <a href="#" class="project-btn secondary">Contact</a>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <div class="project-header">
+                                <h4 class="project-title">IoT Home Automation System</h4>
+                                <div class="project-author">by John Doe</div>
+                            </div>
+                            <p class="project-description">
+                                Creating a smart home automation system using IoT devices and sensors. The project includes developing both hardware interfaces and a web-based control panel.
+                            </p>
+                            <div class="project-skills">
+                                <span class="skill-tag">Arduino</span>
+                                <span class="skill-tag">Raspberry Pi</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">MQTT</span>
+                                <span class="skill-tag">Hardware Programming</span>
+                            </div>
+                            <div class="project-meta">
+                                <span class="project-team-size">Looking for 4 members</span>
+                                <span class="project-status completed">Completed</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="project-btn secondary">View Project</a>
+                                <a href="#" class="project-btn secondary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Empty state for projects -->
+                    <div class="projects-empty" id="projects-empty" style="display: none;">
+                        <div class="empty-icon">💻</div>
+                        <h4 class="empty-title">No Projects Yet</h4>
+                        <p class="empty-message">
+                            Create your first project to find collaborators and build something amazing together!
+                        </p>
+                        <button class="empty-action" onclick="document.getElementById('create-project-btn').click()">
+                            Create Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Coding Club. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Project Creation Modal -->
+    <div class="modal" id="project-modal">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Create New Project</h3>
+                <button class="modal-close" id="modal-close" aria-label="Close modal">
+                    <span class="close-icon">✕</span>
+                </button>
+            </div>
+            
+            <form class="project-form" id="project-form">
+                <div class="message" id="project-form-message" style="display: none;"></div>
+                <div class="form-group">
+                    <label for="project-title" class="form-label">Project Title *</label>
+                    <input 
+                        type="text" 
+                        id="project-title" 
+                        class="form-input" 
+                        placeholder="Enter project title"
+                        maxlength="100"
+                        required
+                    >
+                    <div class="form-feedback" id="project-title-feedback"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="project-description" class="form-label">Description *</label>
+                    <textarea 
+                        id="project-description" 
+                        class="form-textarea" 
+                        placeholder="Describe your project, goals, and what you're looking to build"
+                        rows="4"
+                        maxlength="500"
+                        required
+                    ></textarea>
+                    <div class="character-counter" id="description-counter">0/500 characters (minimum 20)</div>
+                    <div class="form-feedback" id="project-description-feedback"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="project-skills" class="form-label">Required Skills *</label>
+                    <input 
+                        type="text" 
+                        id="project-skills" 
+                        class="form-input" 
+                        placeholder="e.g., JavaScript, React, Node.js, Python (comma-separated)"
+                        required
+                    >
+                    <div class="form-help">Enter skills separated by commas. Be specific about technologies, frameworks, or expertise needed.</div>
+                    <div class="form-feedback" id="project-skills-feedback"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="team-size" class="form-label">Team Size Needed *</label>
+                    <select id="team-size" class="form-select" required>
+                        <option value="">Select team size...</option>
+                        <option value="1">1 additional member</option>
+                        <option value="2">2 additional members</option>
+                        <option value="3">3 additional members</option>
+                        <option value="4">4 additional members</option>
+                        <option value="5+">5+ additional members</option>
+                    </select>
+                    <div class="form-feedback" id="team-size-feedback"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="contact-email" class="form-label">Contact Email *</label>
+                    <input 
+                        type="email" 
+                        id="contact-email" 
+                        class="form-input" 
+                        placeholder="your.email@example.com"
+                        required
+                    >
+                    <div class="form-feedback" id="contact-email-feedback"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="contact-discord" class="form-label">Discord Username (Optional)</label>
+                    <input 
+                        type="text" 
+                        id="contact-discord" 
+                        class="form-input" 
+                        placeholder="username#1234"
+                        maxlength="50"
+                    >
+                    <div class="form-feedback" id="contact-discord-feedback"></div>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancel-project">
+                        Cancel
+                    </button>
+                    <button type="submit" class="btn btn-primary">
+                        <span class="btn-icon">🚀</span>
+                        Create Project
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize projects when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof projectsManager !== 'undefined') {
+                projectsManager.init();
+            }
+        });
+    </script>
+</body>
+</html>

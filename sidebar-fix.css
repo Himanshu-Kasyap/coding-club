@@ -1,0 +1,105 @@
+/* EMERGENCY SIDEBAR FIX - Add this to override all styles */
+
+/* Reset and force fixed positioning */
+.sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 280px !important;
+    height: 100vh !important;
+    z-index: 10000 !important;
+    background-color: #1e293b !important;
+    color: #e2e8f0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1) !important;
+    transform: none !important;
+    -webkit-transform: none !important;
+    will-change: auto !important;
+    backface-visibility: visible !important;
+    -webkit-backface-visibility: visible !important;
+}
+
+/* Force all child elements to not interfere */
+.sidebar * {
+    position: relative !important;
+    transform: none !important;
+    -webkit-transform: none !important;
+}
+
+/* Ensure sidebar header stays in place */
+.sidebar-header {
+    padding: 2rem 1.5rem !important;
+    border-bottom: 1px solid #334155 !important;
+    background: linear-gradient(135deg, #1e293b, #0f172a) !important;
+    flex-shrink: 0 !important;
+}
+
+/* Ensure sidebar navigation stays in place */
+.sidebar-nav {
+    flex: 1 !important;
+    padding: 1.5rem 0 !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+}
+
+.sidebar-menu {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.sidebar-link {
+    display: flex !important;
+    align-items: center !important;
+    padding: 1rem 1.5rem !important;
+    color: #94a3b8 !important;
+    text-decoration: none !important;
+    transition: all 0.15s ease-in-out !important;
+    border-left: 3px solid transparent !important;
+}
+
+.sidebar-link:hover {
+    background-color: #334155 !important;
+    color: #e2e8f0 !important;
+    border-left-color: #2563eb !important;
+}
+
+.sidebar-link.active {
+    background-color: #2563eb !important;
+    color: white !important;
+    border-left-color: #10b981 !important;
+}
+
+/* Force main content to respect sidebar */
+.main-content {
+    margin-left: 280px !important;
+    width: calc(100% - 280px) !important;
+    min-height: 100vh !important;
+    position: relative !important;
+    background: #ffffff !important;
+}
+
+/* Reset body to not interfere */
+body.sidebar-layout {
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden !important;
+    position: relative !important;
+}
+
+html {
+    overflow-x: hidden !important;
+    position: relative !important;
+}
+
+/* Collapsed state */
+.sidebar.collapsed {
+    width: 80px !important;
+}
+
+.sidebar.collapsed + .main-content {
+    margin-left: 80px !important;
+    width: calc(100% - 80px) !important;
+}

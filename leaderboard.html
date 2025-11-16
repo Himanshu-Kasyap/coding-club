@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Coding Club Leaderboard - Member Rankings and Points">
+    <meta name="keywords" content="coding, club, leaderboard, rankings, points">
+    <meta name="author" content="Coding Club">
+    <title>Leaderboard - Coding Club</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="sidebar-fix.css">
+    <link rel="stylesheet" href="dark-mode.css">
+    <link rel="stylesheet" href="page-structure-fix.css">
+    <link rel="stylesheet" href="enhanced-modern-styles.css">
+    <link rel="stylesheet" href="enhanced-page-styles.css">
+</head>
+<body class="sidebar-layout">
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1 class="sidebar-logo">Coding Club</h1>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <ul class="sidebar-menu">
+                <li class="sidebar-item">
+                    <a href="dashboard.html" class="sidebar-link">
+                        <span class="sidebar-icon">📊</span>
+                        <span class="sidebar-text">Dashboard</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="events.html" class="sidebar-link">
+                        <span class="sidebar-icon">📅</span>
+                        <span class="sidebar-text">Events</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="leaderboard.html" class="sidebar-link active">
+                        <span class="sidebar-icon">🏆</span>
+                        <span class="sidebar-text">Leaderboard</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="projects.html" class="sidebar-link">
+                        <span class="sidebar-icon">💻</span>
+                        <span class="sidebar-text">Projects</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="contact.html" class="sidebar-link">
+                        <span class="sidebar-icon">📧</span>
+                        <span class="sidebar-text">Contact</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        
+        <!-- Dark Mode Toggle -->
+        <div class="sidebar-footer">
+            <div class="dark-mode-toggle">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon sun">☀️</span>
+                    <span class="theme-icon moon">🌙</span>
+                    <span class="toggle-slider"></span>
+                </button>
+                <span class="theme-label">Dark Mode</span>
+            </div>
+        </div>
+        
+        <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+            <span class="toggle-icon">‹</span>
+        </button>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <div class="content-wrapper">
+            <div class="dashboard-container">
+                <!-- Leaderboard Header -->
+                <div class="dashboard-header animate-fade-in">
+                    <h1 class="dashboard-title">Club Rankings</h1>
+                    <p class="dashboard-subtitle">See how you stack up against other members in the coding community</p>
+                </div>
+            
+                <div class="page-content">
+                <!-- Welcome Section -->
+                <div class="welcome-section">
+                    <div class="welcome-content">
+                        <h2 class="welcome-title">Leaderboard 🏆</h2>
+                        <p class="welcome-subtitle">Compete with fellow members and climb the ranks through coding challenges and contributions</p>
+                    </div>
+                </div>
+                    
+                <!-- Current Rank Section -->
+                <div class="dashboard-secondary-grid">
+                    <div class="leaderboard-rank-card">
+                        <div class="rank-header">
+                            <h3 class="rank-title">Your Current Rank</h3>
+                            <div class="rank-badge-large gold">
+                                <span class="rank-number-large">1</span>
+                                <span class="rank-crown-large">👑</span>
+                            </div>
+                        </div>
+                        <div class="rank-details">
+                            <p class="rank-description">You're currently #1 in the club!</p>
+                            <div class="rank-comparison">
+                                <span class="rank-ahead">+270 points ahead of #2</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="current-challenges-card">
+                        <div class="challenges-header">
+                            <h3 class="challenges-title">Filter by Domain</h3>
+                        </div>
+                        <div class="challenges-list">
+                            <button class="challenge-item active" data-domain="all">
+                                <div class="challenge-icon">🌟</div>
+                                <div class="challenge-info">
+                                    <div class="challenge-name">All Domains</div>
+                                </div>
+                            </button>
+                            <button class="challenge-item" data-domain="frontend">
+                                <div class="challenge-icon">🎨</div>
+                                <div class="challenge-info">
+                                    <div class="challenge-name">Frontend</div>
+                                </div>
+                            </button>
+                            <button class="challenge-item" data-domain="backend">
+                                <div class="challenge-icon">⚙️</div>
+                                <div class="challenge-info">
+                                    <div class="challenge-name">Backend</div>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                    
+                <!-- Leaderboard Rankings -->
+                <div class="achievements-section">
+                    <div class="achievements-header">
+                        <h3 class="achievements-title">Top Members</h3>
+                        <span class="achievements-count">10 members</span>
+                    </div>
+                    
+                    <div class="achievements-content" id="leaderboard-tbody">
+                        <!-- Example Leaderboard Data -->
+                        <div class="achievement-item">
+                            <div class="achievement-icon">🥇</div>
+                            <div class="achievement-info">
+                                <div class="achievement-title">Alice Johnson</div>
+                                <div class="achievement-description">Expert Level • Full-Stack Development</div>
+                                <div class="achievement-date">Member since September 2023</div>
+                            </div>
+                            <div class="achievement-points">2,450 pts</div>
+                        </div>
+                                            <span class="rank-number">1</span>
+                                            <span class="rank-crown">👑</span>
+                                        </div>
+                                    </td>
+                                    <td class="member-cell">
+                                        <div class="member-info">
+                                            <div class="member-avatar">AJ</div>
+                                            <div class="member-details">
+                                                <div class="member-name">Alice Johnson</div>
+                                                <div class="member-title">Full-Stack Developer</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="points-cell">
+                                        <div class="points-value">2,450</div>
+                                        <div class="points-change positive">+200</div>
+                                    </td>
+                                    <td class="level-cell">
+                                        <div class="level-info">
+                                            <span class="level-badge expert">Expert</span>
+                                            <div class="level-progress-bar">
+                                                <div class="level-progress-fill" style="width: 85%"></div>
+                                            </div>
+                                            <span class="level-progress-text">2550/3000</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                
+                                <tr class="leaderboard-row rank-2">
+                                    <td class="rank-cell">
+                                        <div class="rank-badge silver">
+                                            <span class="rank-number">2</span>
+                                        </div>
+                                    </td>
+                                    <td class="member-cell">
+                                        <div class="member-info">
+                                            <div class="member-avatar">BS</div>
+                                            <div class="member-details">
+                                                <div class="member-name">Bob Smith</div>
+                                                <div class="member-title">Frontend Specialist</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="points-cell">
+                                        <div class="points-value">2,180</div>
+                                        <div class="points-change positive">+150</div>
+                                    </td>
+                                    <td class="level-cell">
+                                        <div class="level-info">
+                                            <span class="level-badge advanced">Advanced</span>
+                                            <div class="level-progress-bar">
+                                                <div class="level-progress-fill" style="width: 72%"></div>
+                                            </div>
+                                            <span class="level-progress-text">2180/3000</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                
+                                <tr class="leaderboard-row rank-3">
+                                    <td class="rank-cell">
+                                        <div class="rank-badge bronze">
+                                            <span class="rank-number">3</span>
+                                        </div>
+                                    </td>
+                                    <td class="member-cell">
+                                        <div class="member-info">
+                                            <div class="member-avatar">CD</div>
+                                            <div class="member-details">
+                                                <div class="member-name">Charlie Davis</div>
+                                                <div class="member-title">AI/ML Engineer</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="points-cell">
+                                        <div class="points-value">1,950</div>
+                                        <div class="points-change positive">+100</div>
+                                    </td>
+                                    <td class="level-cell">
+                                        <div class="level-info">
+                                            <span class="level-badge advanced">Advanced</span>
+                                            <div class="level-progress-bar">
+                                                <div class="level-progress-fill" style="width: 65%"></div>
+                                            </div>
+                                            <span class="level-progress-text">1950/3000</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                
+                                <tr class="leaderboard-row">
+                                    <td class="rank-cell">
+                                        <div class="rank-badge">
+                                            <span class="rank-number">4</span>
+                                        </div>
+                                    </td>
+                                    <td class="member-cell">
+                                        <div class="member-info">
+                                            <div class="member-avatar">DW</div>
+                                            <div class="member-details">
+                                                <div class="member-name">Diana Wilson</div>
+                                                <div class="member-title">Blockchain Developer</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="points-cell">
+                                        <div class="points-value">1,720</div>
+                                        <div class="points-change positive">+80</div>
+                                    </td>
+                                    <td class="level-cell">
+                                        <span class="level-badge advanced">Advanced</span>
+                                    </td>
+                                </tr>
+                                
+                                <tr class="leaderboard-row">
+                                    <td class="rank-cell">
+                                        <div class="rank-badge">
+                                            <span class="rank-number">5</span>
+                                        </div>
+                                    </td>
+                                    <td class="member-cell">
+                                        <div class="member-info">
+                                            <div class="member-avatar">EM</div>
+                                            <div class="member-details">
+                                                <div class="member-name">Eva Martinez</div>
+                                                <div class="member-title">Data Scientist</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="points-cell">
+                                        <div class="points-value">1,580</div>
+                                        <div class="points-change positive">+120</div>
+                                    </td>
+                                    <td class="level-cell">
+                                        <span class="level-badge intermediate">Intermediate</span>
+                                    </td>
+                                </tr>
+                                
+                                <tr class="leaderboard-row">
+                                    <td class="rank-cell">
+                                        <div class="rank-badge">
+                                            <span class="rank-number">6</span>
+                                        </div>
+                                    </td>
+                                    <td class="member-cell">
+                                        <div class="member-info">
+                                            <div class="member-avatar">FG</div>
+                                            <div class="member-details">
+                                                <div class="member-name">Frank Garcia</div>
+                                                <div class="member-title">Mobile Developer</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="points-cell">
+                                        <div class="points-value">1,420</div>
+                                        <div class="points-change positive">+90</div>
+                                    </td>
+                                    <td class="level-cell">
+                                        <span class="level-badge intermediate">Intermediate</span>
+                                    </td>
+                                </tr>
+                                
+                                <tr class="leaderboard-row">
+                                    <td class="rank-cell">
+                                        <div class="rank-badge">
+                                            <span class="rank-number">7</span>
+                                        </div>
+                                    </td>
+                                    <td class="member-cell">
+                                        <div class="member-info">
+                                            <div class="member-avatar">GH</div>
+                                            <div class="member-details">
+                                                <div class="member-name">Grace Harris</div>
+                                                <div class="member-title">DevOps Engineer</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="points-cell">
+                                        <div class="points-value">1,250</div>
+                                        <div class="points-change neutral">+0</div>
+                                    </td>
+                                    <td class="level-cell">
+                                        <span class="level-badge intermediate">Intermediate</span>
+                                    </td>
+                                </tr>
+                                
+                                <tr class="leaderboard-row">
+                                    <td class="rank-cell">
+                                        <div class="rank-badge">
+                                            <span class="rank-number">8</span>
+                                        </div>
+                                    </td>
+                                    <td class="member-cell">
+                                        <div class="member-info">
+                                            <div class="member-avatar">HI</div>
+                                            <div class="member-details">
+                                                <div class="member-name">Henry Ivanov</div>
+                                                <div class="member-title">Game Developer</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="points-cell">
+                                        <div class="points-value">1,100</div>
+                                        <div class="points-change positive">+50</div>
+                                    </td>
+                                    <td class="level-cell">
+                                        <span class="level-badge intermediate">Intermediate</span>
+                                    </td>
+                                </tr>
+                                
+                                <tr class="leaderboard-row">
+                                    <td class="rank-cell">
+                                        <div class="rank-badge">
+                                            <span class="rank-number">9</span>
+                                        </div>
+                                    </td>
+                                    <td class="member-cell">
+                                        <div class="member-info">
+                                            <div class="member-avatar">IJ</div>
+                                            <div class="member-details">
+                                                <div class="member-name">Iris Jackson</div>
+                                                <div class="member-title">UI/UX Designer</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="points-cell">
+                                        <div class="points-value">980</div>
+                                        <div class="points-change positive">+75</div>
+                                    </td>
+                                    <td class="level-cell">
+                                        <span class="level-badge beginner">Beginner</span>
+                                    </td>
+                                </tr>
+                                
+                                <tr class="leaderboard-row">
+                                    <td class="rank-cell">
+                                        <div class="rank-badge">
+                                            <span class="rank-number">10</span>
+                                        </div>
+                                    </td>
+                                    <td class="member-cell">
+                                        <div class="member-info">
+                                            <div class="member-avatar">JK</div>
+                                            <div class="member-details">
+                                                <div class="member-name">Jack Kim</div>
+                                                <div class="member-title">Backend Developer</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="points-cell">
+                                        <div class="points-value">850</div>
+                                        <div class="points-change positive">+60</div>
+                                    </td>
+                                    <td class="level-cell">
+                                        <span class="level-badge beginner">Beginner</span>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <!-- Empty state -->
+                    <div class="leaderboard-empty" id="leaderboard-empty" style="display: none;">
+                        <div class="empty-icon">🏆</div>
+                        <h4 class="empty-title">No Members Found</h4>
+                        <p class="empty-message">
+                            The leaderboard will show member rankings once users start earning points.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Admin Panel (visible only to admins) -->
+                <div class="admin-panel" id="admin-panel" style="display: none;">
+                    <div class="admin-panel-header">
+                        <h3 class="admin-panel-title">Admin Controls</h3>
+                        <span class="admin-badge">Admin Only</span>
+                    </div>
+                    
+                    <div class="admin-panel-content">
+                        <form class="point-allocation-form" id="point-allocation-form">
+                            <div class="message" id="admin-form-message" style="display: none;"></div>
+                            <div class="form-group">
+                                <label for="user-select" class="form-label">Select Member</label>
+                                <select id="user-select" class="form-select" required>
+                                    <option value="">Choose a member...</option>
+                                    <!-- Options will be populated by JavaScript -->
+                                </select>
+                                <div class="form-feedback" id="user-select-feedback"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="points-input" class="form-label">Points to Add</label>
+                                <input 
+                                    type="number" 
+                                    id="points-input" 
+                                    class="form-input" 
+                                    min="1" 
+                                    max="1000" 
+                                    step="1" 
+                                    placeholder="Enter points (1-1000)"
+                                    required
+                                >
+                                <div class="form-feedback" id="points-input-feedback"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="reason-input" class="form-label">Reason (Optional)</label>
+                                <input 
+                                    type="text" 
+                                    id="reason-input" 
+                                    class="form-input" 
+                                    placeholder="e.g., Event participation, Achievement"
+                                    maxlength="100"
+                                >
+                                <div class="form-feedback" id="reason-input-feedback"></div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">
+                                    <span class="btn-icon">➕</span>
+                                    Add Points
+                                </button>
+                                <button type="reset" class="btn btn-secondary">
+                                    <span class="btn-icon">🔄</span>
+                                    Reset
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Coding Club. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize leaderboard when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof leaderboardManager !== 'undefined') {
+                leaderboardManager.init();
+            }
+        });
+    </script>
+</body>
+</html>
